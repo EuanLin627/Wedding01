@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Euan & Angela | Wedding Invitation</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Noto+Serif+TC:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sun: '#d4a373',
+                        sage: '#8da399',
+                        dark: '#333333',
+                        warmbrown: '#b5845c'
+                    },
+                    fontFamily: {
+                        sans: ['Cormorant Garamond', 'Noto Serif TC', 'serif'],
+                        serif: ['Cormorant Garamond', 'Noto Serif TC', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body { font-family: 'Cormorant Garamond', 'Noto Serif TC', serif; scroll-behavior: smooth; background-color: #faf9f8; color: #333333; }
+        .glass-nav { background: rgba(255, 255, 255, 0.6); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255, 255, 255, 0.3); }
+        .glow-card { background: rgba(255, 255, 255, 0.95); box-shadow: 0 8px 32px rgba(212, 163, 115, 0.15), 0 2px 10px rgba(141, 163, 153, 0.1); border-radius: 12px; backdrop-filter: blur(4px); }
+        .vertical-divider { width: 1px; height: 40px; background: linear-gradient(to bottom, rgba(212,163,115,0.1), rgba(212,163,115,0.5), rgba(212,163,115,0.1)); }
+        .v-card { background: #ffffff; box-shadow: 0 15px 40px rgba(141, 163, 153, 0.12); border: 1px solid rgba(141, 163, 153, 0.15); border-radius: 20px; }
+        .input-field { width: 100%; background: transparent; border: none; border-bottom: 1px solid #8da399; padding: 8px 0; font-size: 1.1rem; color: #333; transition: border-color 0.3s; }
+        .input-field:focus { outline: none; border-bottom-color: #d4a373; border-bottom-width: 2px; }
+        select.input-field { appearance: none; background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%238da399%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E"); background-repeat: no-repeat; background-position: right 0.7em top 50%; background-size: 0.65em auto; }
+        .hidden-iframe { display: none; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <nav class="fixed w-full top-0 z-50 glass-nav transition-all duration-300">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home" class="text-2xl font-bold tracking-widest text-sun">E & A</a>
+            <div class="space-x-4 md:space-x-8 text-sm md:text-base font-medium tracking-widest text-sage">
+                <a href="#quote" class="hover:text-sun transition">關於我們</a>
+                <a href="#details" class="hover:text-sun transition">婚禮詳情</a>
+                <a href="#rsvp" class="hover:text-sun transition">出席回函</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="relative w-full h-screen flex flex-col justify-between items-center overflow-hidden pb-12 md:pb-16 pt-24 md:pt-28">
+        <div class="absolute inset-0 z-0 bg-cover bg-center" style="background-image: url('https://1drv.ms/i/c/b0ca0689b32648e6/IQT8b4YOJYeETIiadcM0tf9rAW2976MGDtYfxTPi33HRjos?width=5998&height=3999');"></div>
+        <div class="absolute inset-0 z-10 bg-black/20"></div>
+
+        <div class="z-20 text-center px-4 text-white">
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-bold tracking-[0.1em] mb-3 drop-shadow-lg">Euan & Angela</h1>
+            <p class="text-2xl md:text-3xl lg:text-4xl tracking-[0.2em] font-light italic drop-shadow-md">2027 . 05 . 01</p>
+        </div>
+
+        <div class="z-20 text-center px-4 w-full">
+            <div class="flex items-center justify-center space-x-2 md:space-x-4">
+                <div class="glow-card px-4 py-3 md:px-6 md:py-4 flex flex-col items-center min-w-[70px] md:min-w-[90px]">
+                    <span id="days" class="text-3xl md:text-5xl font-bold text-sun">00</span>
+                    <span class="text-xs md:text-sm text-sage tracking-widest mt-1">DAYS</span>
+                </div>
+                <div class="vertical-divider"></div>
+                <div class="glow-card px-4 py-3 md:px-6 md:py-4 flex flex-col items-center min-w-[70px] md:min-w-[90px]">
+                    <span id="hours" class="text-3xl md:text-5xl font-bold text-sun">00</span>
+                    <span class="text-xs md:text-sm text-sage tracking-widest mt-1">HRS</span>
+                </div>
+                <div class="vertical-divider"></div>
+                <div class="glow-card px-4 py-3 md:px-6 md:py-4 flex flex-col items-center min-w-[70px] md:min-w-[90px]">
+                    <span id="minutes" class="text-3xl md:text-5xl font-bold text-sun">00</span>
+                    <span class="text-xs md:text-sm text-sage tracking-widest mt-1">MINS</span>
+                </div>
+                <div class="vertical-divider"></div>
+                <div class="glow-card px-4 py-3 md:px-6 md:py-4 flex flex-col items-center min-w-[70px] md:min-w-[90px]">
+                    <span id="seconds" class="text-3xl md:text-5xl font-bold text-sun">00</span>
+                    <span class="text-xs md:text-sm text-sage tracking-widest mt-1">SECS</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="quote" class="py-12 md:py-16 bg-warmbrown text-white text-center relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5 bg-[url('https://www.transparenttextures.com/patterns/paper.png')]"></div>
+        <div class="relative z-10 max-w-3xl mx-auto px-6">
+            <span class="text-4xl md:text-5xl font-serif text-white/15 block mb-3">“</span>
+            <p class="text-lg md:text-2xl leading-relaxed font-light tracking-widest max-w-2xl mx-auto">
+                「在無數個平行時空裡，我總能認出你的眼睛。<br>
+                這份冒險，因為有你，才有了前行的勇氣。」
+            </p>
+            <span class="text-4xl md:text-5xl font-serif text-white/15 block leading-none mt-2">”</span>
+            <div class="w-12 h-[1px] bg-white/30 mx-auto mt-6"></div>
+        </div>
+    </section>
+
+    <section id="details" class="py-24 bg-[#faf9f8] px-4 relative">
+        <div class="max-w-5xl mx-auto relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-sun mb-2 tracking-widest">Wedding Details</h2>
+                <p class="text-sage tracking-widest text-sm">婚禮與婚宴資訊</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+                <!-- Ceremony -->
+                <div class="v-card p-8 md:p-12 text-center flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-2xl font-bold text-sun mb-2 tracking-widest">證婚儀式</h3>
+                        <p class="text-sage tracking-widest text-xs mb-10">The Holy Ceremony</p>
+                        <div class="space-y-8 text-base">
+                            <div>
+                                <h4 class="text-xs text-gray-400 tracking-[0.2em] mb-1">DATE 日期</h4>
+                                <p class="font-semibold tracking-wider text-dark">2027 年 05 月 01 日 (星期六)</p>
+                            </div>
+                            <div>
+                                <h4 class="text-xs text-gray-400 tracking-[0.2em] mb-1">TIME 時間</h4>
+                                <p class="font-semibold tracking-wider text-dark">14:30 入場 / 15:00 典禮開始</p>
+                            </div>
+                            <div>
+                                <h4 class="text-xs text-gray-400 tracking-[0.2em] mb-1">LOCATION 地點</h4>
+                                <p class="font-semibold tracking-wider text-dark mb-1">基督教會景美禮拜堂</p>
+                                <p class="text-sm text-gray-500">台北市文山區羅斯福路六段168-1號</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-12 pt-6 border-t border-sage/20">
+                        <a href="https://www.google.com/maps/search/?api=1&query=基督教會景美禮拜堂" target="_blank" class="inline-flex items-center justify-center space-x-2 bg-sage hover:bg-sun text-white py-3 px-6 rounded-full tracking-wider text-sm font-semibold shadow-md hover:shadow-lg transition-all duration-300 w-full">
+                            <span>開啟 Google 地圖導航 (Open Map)</span>
+                        </a>
+                    </div>
+                </div>
+                <!-- Banquet -->
+                <div class="v-card p-8 md:p-12 text-center flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-2xl font-bold text-sun mb-2 tracking-widest">婚宴資訊</h3>
+                        <p class="text-sage tracking-widest text-xs mb-10">The Wedding Banquet</p>
+                        <div class="space-y-8 text-base">
+                            <div>
+                                <h4 class="text-xs text-gray-400 tracking-[0.2em] mb-1">DATE 日期</h4>
+                                <p class="font-semibold tracking-wider text-dark">2027 年 05 月 01 日 (星期六)</p>
+                            </div>
+                            <div>
+                                <h4 class="text-xs text-gray-400 tracking-[0.2em] mb-1">TIME 時間</h4>
+                                <p class="font-semibold tracking-wider text-dark">17:30 入席 / 18:00 開席</p>
+                            </div>
+                            <div>
+                                <h4 class="text-xs text-gray-400 tracking-[0.2em] mb-1">LOCATION 地點</h4>
+                                <p class="font-semibold tracking-wider text-dark mb-1">格萊天漾大飯店 15樓 - 天闊廳</p>
+                                <p class="text-sm text-gray-500">臺北市萬華區艋舺大道101號15樓</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-12 pt-6 border-t border-sage/20">
+                        <a href="https://www.google.com/maps/search/?api=1&query=格萊天漾大飯店" target="_blank" class="inline-flex items-center justify-center space-x-2 bg-sage hover:bg-sun text-white py-3 px-6 rounded-full tracking-wider text-sm font-semibold shadow-md hover:shadow-lg transition-all duration-300 w-full">
+                            <span>開啟 Google 地圖導航 (Open Map)</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rsvp" class="py-24 bg-sage/5 px-4 relative">
+        <div class="max-w-2xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-sun mb-2 tracking-widest">出席回函</h2>
+                <p class="text-sage tracking-widest text-sm">Awaiting Your Reply</p>
+            </div>
+
+            <iframe name="hidden_iframe" id="hidden_iframe" class="hidden-iframe"></iframe>
+            
+            <form id="rsvp-form" action="https://docs.google.com/forms/d/e/1FAIpQLSc4t2pqhtlAkrUua2Mkd3qm11YomVDFzb2uxaTinTcuprOtBg/formResponse" method="POST" target="hidden_iframe" class="bg-white p-8 md:p-12 rounded-2xl shadow-[0_10px_30px_rgba(212,163,115,0.08)] space-y-8">
+                
+                <div>
+                    <label class="block text-xs font-semibold text-sage tracking-widest mb-1">姓名 NAME <span class="text-sun">*</span></label>
+                    <input type="text" name="entry.2047345391" required class="input-field">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold text-sage tracking-widest mb-1">關係 RELATIONSHIP <span class="text-sun">*</span></label>
+                    <select name="entry.1339287923" required class="input-field">
+                        <option value="" disabled selected>請選擇...</option>
+                        <option value="男方家人">男方家人</option>
+                        <option value="男方好友">男方好友</option>
+                        <option value="男方同事">男方同事</option>
+                        <option value="女方家人">女方家人</option>
+                        <option value="女方好友">女方好友</option>
+                        <option value="女方同事">女方同事</option>
+                        <option value="景美禮拜堂">景美禮拜堂</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold text-sage tracking-widest mb-1">出席意願 ATTENDANCE <span class="text-sun">*</span></label>
+                    <select name="entry.1336036681" required class="input-field">
+                        <option value="" disabled selected>請選擇...</option>
+                        <option value="當然，一定到!">當然，一定到！</option>
+                        <option value="很遺憾，無法出席">很遺憾，當天無法出席</option>
+                    </select>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <label class="block text-xs font-semibold text-sage tracking-widest mb-1">聯絡電話 PHONE <span class="text-sun">*</span></label>
+                        <input type="tel" name="entry.1766251007" required class="input-field">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-sage tracking-widest mb-1">電子信箱 EMAIL <span class="text-sun">*</span></label>
+                        <input type="email" name="entry.1188616045" required class="input-field">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-4 border-t border-sage/10">
+                    <div class="flex flex-col justify-between items-start py-2">
+                        <label class="block text-xs font-semibold text-sage tracking-widest">參加婚禮人數 CEREMONY GUESTS</label>
+                        <div class="flex items-center space-x-4 mt-3">
+                            <button type="button" onclick="decrement('ceremony-guests')" class="w-8 h-8 rounded-full border border-sage/40 text-sage hover:bg-sage hover:text-white transition flex items-center justify-center font-bold text-lg">-</button>
+                            <input type="number" id="ceremony-guests" name="entry.630238932" value="0" min="0" class="w-12 text-center bg-transparent border-b border-sage/30 text-lg font-semibold text-dark" readonly>
+                            <button type="button" onclick="increment('ceremony-guests')" class="w-8 h-8 rounded-full border border-sage/40 text-sage hover:bg-sage hover:text-white transition flex items-center justify-center font-bold text-lg">+</button>
+                        </div>
+                    </div>
+                    <div class="flex flex-col justify-between items-start py-2">
+                        <label class="block text-xs font-semibold text-sage tracking-widest">參加婚宴人數 BANQUET GUESTS</label>
+                        <div class="flex items-center space-x-4 mt-3">
+                            <button type="button" onclick="decrement('banquet-guests')" class="w-8 h-8 rounded-full border border-sage/40 text-sage hover:bg-sage hover:text-white transition flex items-center justify-center font-bold text-lg">-</button>
+                            <input type="number" id="banquet-guests" name="entry.1535829381" value="0" min="0" class="w-12 text-center bg-transparent border-b border-sage/30 text-lg font-semibold text-dark" readonly>
+                            <button type="button" onclick="increment('banquet-guests')" class="w-8 h-8 rounded-full border border-sage/40 text-sage hover:bg-sage hover:text-white transition flex items-center justify-center font-bold text-lg">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="dynamic-fields" class="hidden space-y-8 bg-sage/5 p-6 rounded-xl border border-sage/10 transition-all duration-300">
+                    <div class="flex flex-col justify-between items-start py-2">
+                        <label class="block text-xs font-semibold text-sage tracking-widest">素食人數 VEGETARIAN GUESTS</label>
+                        <div class="flex items-center space-x-4 mt-3">
+                            <button type="button" onclick="decrement('vegetarian-guests')" class="w-8 h-8 rounded-full border border-sage/40 text-sage hover:bg-sage hover:text-white transition flex items-center justify-center font-bold text-lg">-</button>
+                            <input type="number" id="vegetarian-guests" name="entry.2080928339" value="0" min="0" class="w-12 text-center bg-transparent border-b border-sage/30 text-lg font-semibold text-dark" readonly>
+                            <button type="button" onclick="increment('vegetarian-guests')" class="w-8 h-8 rounded-full border border-sage/40 text-sage hover:bg-sage hover:text-white transition flex items-center justify-center font-bold text-lg">+</button>
+                        </div>
+                    </div>
+                    <div class="flex flex-col justify-between items-start py-2">
+                        <label class="block text-xs font-semibold text-sage tracking-widest">需要兒童椅 HIGH CHAIR</label>
+                        <div class="flex items-center space-x-4 mt-3">
+                            <button type="button" onclick="decrement('high-chairs')" class="w-8 h-8 rounded-full border border-sage/40 text-sage hover:bg-sage hover:text-white transition flex items-center justify-center font-bold text-lg">-</button>
+                            <input type="number" id="high-chairs" name="entry.1521896031" value="0" min="0" class="w-12 text-center bg-transparent border-b border-sage/30 text-lg font-semibold text-dark" readonly>
+                            <button type="button" onclick="increment('high-chairs')" class="w-8 h-8 rounded-full border border-sage/40 text-sage hover:bg-sage hover:text-white transition flex items-center justify-center font-bold text-lg">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 喜帖與地址 -->
+                <div class="space-y-4">
+                    <label class="block text-xs font-semibold text-sage tracking-widest mb-1">喜帖 WEDDING INVITATION <span class="text-sun">*</span></label>
+                    <select id="invitation-type" name="entry.1299100011" required onchange="toggleAddress(this.value)" class="input-field">
+                        <option value="" disabled selected>請選擇喜帖需求...</option>
+                        <option value="電子喜帖">電子喜帖</option>
+                        <option value="紙本喜帖">紙本喜帖</option>
+                        <option value="不用喔，已經記起資訊了！">不用喔，已經記起資訊了！</option>
+                    </select>
+                    <div id="address-container" class="hidden">
+                        <label class="block text-xs font-semibold text-sage tracking-widest mb-1">寄送地址 MAILING ADDRESS <span class="text-sun">*</span></label>
+                        <input type="text" id="mailing-address" name="entry.1735431306" placeholder="請輸入您的郵寄地址" class="input-field">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold text-sage tracking-widest mb-1">給新人的祝福 BLESSINGS <span class="text-sun">*</span></label>
+                    <textarea name="entry.1716942766" rows="3" class="input-field resize-none" required></textarea>
+                </div>
+
+                <div class="pt-4 text-center">
+                    <button type="submit" id="submit-btn" class="bg-sun text-white px-12 py-3 rounded-full tracking-[0.2em] font-bold shadow-lg hover:bg-[#c29161] hover:shadow-xl transition duration-300 w-full md:w-auto">
+                        送出回函 SUBMIT
+                    </button>
+                </div>
+            </form>
+
+            <div id="success-message" class="hidden text-center mt-8 p-8 bg-white rounded-2xl shadow-lg border border-sun">
+                <h3 class="text-2xl font-bold text-sun mb-2 tracking-widest">感謝您的回覆</h3>
+                <p class="text-sage tracking-widest">我們已收到您的資訊，期待與您分享這份喜悅！</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-8">
+        <p class="font-serif tracking-widest text-sm text-gray-400">© 2027 Euan & Angela. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        const weddingDate = new Date("May 1, 2027 12:00:00").getTime();
+        const timer = setInterval(function() {
+            const now = new Date().getTime();
+            const distance = weddingDate - now;
+            if (distance < 0) { clearInterval(timer); return; }
+            document.getElementById("days").innerText = Math.floor(distance / (1000 * 60 * 60 * 24)).toString().padStart(2, '0');
+            document.getElementById("hours").innerText = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)).toString().padStart(2, '0');
+            document.getElementById("minutes").innerText = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60)).toString().padStart(2, '0');
+            document.getElementById("seconds").innerText = Math.floor((distance % (1000 * 60)) / 1000).toString().padStart(2, '0');
+        }, 1000);
+
+        function increment(id) {
+            const input = document.getElementById(id);
+            let val = parseInt(input.value, 10) || 0;
+            input.value = val + 1;
+            if (id === 'banquet-guests') toggleDynamicFields(val + 1);
+        }
+
+        function decrement(id) {
+            const input = document.getElementById(id);
+            let val = parseInt(input.value, 10) || 0;
+            if (val > 0) {
+                input.value = val - 1;
+                if (id === 'banquet-guests') toggleDynamicFields(val - 1);
+            }
+        }
+
+        function toggleDynamicFields(count) {
+            const dynamicFields = document.getElementById('dynamic-fields');
+            if (count > 0) { dynamicFields.classList.remove('hidden'); } 
+            else { dynamicFields.classList.add('hidden'); }
+        }
+
+        function toggleAddress(val) {
+            const container = document.getElementById('address-container');
+            const input = document.getElementById('mailing-address');
+            if (val === '紙本喜帖') {
+                container.classList.remove('hidden');
+                input.setAttribute('required', 'required');
+            } else {
+                container.classList.add('hidden');
+                input.removeAttribute('required');
+                input.value = ''; // 清空地址
+            }
+        }
+
+        const rsvpForm = document.getElementById('rsvp-form');
+        const submitBtn = document.getElementById('submit-btn');
+        const successMessage = document.getElementById('success-message');
+        let submitted = false;
+
+        document.getElementById('hidden_iframe').addEventListener('load', function() {
+            if (submitted) {
+                rsvpForm.style.display = 'none';
+                successMessage.classList.remove('hidden');
+                successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+        });
+
+        rsvpForm.addEventListener('submit', function() {
+            submitted = true;
+            submitBtn.innerText = '處理中...';
+            submitBtn.disabled = true;
+        });
+    </script>
+</body>
+</html>
