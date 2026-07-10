@@ -173,9 +173,14 @@
                 <p class="text-sage tracking-widest text-sm">Awaiting Your Reply</p>
             </div>
 
-            <iframe name="hidden_iframe" id="hidden_iframe" class="hidden-iframe"></iframe>
+            <!-- 測試模式：已停用 hidden iframe，送出後會直接顯示 Google 回傳頁面 -->
             
-            <form id="rsvp-form" action="https://docs.google.com/forms/d/e/1FAIpQLSc4t2pqhtlAkrUua2Mkd3qm11YomVDFzb2uxaTinTcuprOtBg/formResponse" method="POST" target="hidden_iframe" class="bg-white p-8 md:p-12 rounded-2xl shadow-[0_10px_30px_rgba(212,163,115,0.08)] space-y-8">
+            <div class="mb-6 p-4 rounded-xl border border-sun/40 bg-white text-center">
+                <p class="text-sun font-semibold tracking-wider">目前為表單測試模式</p>
+                <p class="text-sm text-gray-500 mt-1">按下送出後會離開婚禮網頁，直接顯示 Google Forms 的回傳結果。</p>
+            </div>
+
+            <form id="rsvp-form" action="https://docs.google.com/forms/d/e/1FAIpQLSc4t2pqhtlAkrUua2Mkd3qm11YomVDFzb2uxaTinTcuprOtBg/formResponse" method="POST" class="bg-white p-8 md:p-12 rounded-2xl shadow-[0_10px_30px_rgba(212,163,115,0.08)] space-y-8">
                 
                 <div>
                     <label class="block text-xs font-semibold text-sage tracking-widest mb-1">姓名 NAME <span class="text-sun">*</span></label>
@@ -339,22 +344,15 @@
             }
         }
 
+        // 測試模式：
+        // 送出後不使用 hidden iframe，也不顯示網站內的成功訊息。
+        // 瀏覽器會直接前往 Google Forms 的回傳頁面，
+        // 方便確認 Google 是否真的接受這筆回覆。
         const rsvpForm = document.getElementById('rsvp-form');
         const submitBtn = document.getElementById('submit-btn');
-        const successMessage = document.getElementById('success-message');
-        let submitted = false;
-
-        document.getElementById('hidden_iframe').addEventListener('load', function() {
-            if (submitted) {
-                rsvpForm.style.display = 'none';
-                successMessage.classList.remove('hidden');
-                successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
-            }
-        });
 
         rsvpForm.addEventListener('submit', function() {
-            submitted = true;
-            submitBtn.innerText = '處理中...';
+            submitBtn.innerText = '正在送往 Google...';
             submitBtn.disabled = true;
         });
     </script>
